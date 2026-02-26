@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spritesheet Editor</title>
+    <script src="jszip.js"></script>
+    <script src="main.js" defer></script>
+
+    <style>
+        body > div {
+            border: 1px solid black;
+            display: flex;
+            flex-direction: column;
+            width: fit-content;
+
+            & > canvas {
+                width: min(30vw, 30vh);
+                image-rendering: pixelated;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button id="start">Create new</button>
+</body>
+</html>
